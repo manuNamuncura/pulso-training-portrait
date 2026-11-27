@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep training-domain validation in a browser-safe module with concrete rule tests; database functions enforce the same invariants on writes.
+- Keep roles in a protected role table and all user-owned reads behind RLS; demo data must never grant administrative access.
