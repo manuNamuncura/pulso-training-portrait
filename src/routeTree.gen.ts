@@ -10,33 +10,141 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AsistenciasRouteImport } from './routes/asistencias'
+import { Route as AuthRouteImport } from './routes/auth'
+import { Route as CatalogoRouteImport } from './routes/catalogo'
+import { Route as ClientesRouteImport } from './routes/clientes'
+import { Route as EntrenamientoRouteImport } from './routes/entrenamiento'
+import { Route as PanelRouteImport } from './routes/panel'
+import { Route as ProgresoRouteImport } from './routes/progreso'
+import { Route as RutinasRouteImport } from './routes/rutinas'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AsistenciasRoute = AsistenciasRouteImport.update({
+  id: '/asistencias',
+  path: '/asistencias',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CatalogoRoute = CatalogoRouteImport.update({
+  id: '/catalogo',
+  path: '/catalogo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClientesRoute = ClientesRouteImport.update({
+  id: '/clientes',
+  path: '/clientes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EntrenamientoRoute = EntrenamientoRouteImport.update({
+  id: '/entrenamiento',
+  path: '/entrenamiento',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PanelRoute = PanelRouteImport.update({
+  id: '/panel',
+  path: '/panel',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProgresoRoute = ProgresoRouteImport.update({
+  id: '/progreso',
+  path: '/progreso',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RutinasRoute = RutinasRouteImport.update({
+  id: '/rutinas',
+  path: '/rutinas',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/asistencias': typeof AsistenciasRoute
+  '/auth': typeof AuthRoute
+  '/catalogo': typeof CatalogoRoute
+  '/clientes': typeof ClientesRoute
+  '/entrenamiento': typeof EntrenamientoRoute
+  '/panel': typeof PanelRoute
+  '/progreso': typeof ProgresoRoute
+  '/rutinas': typeof RutinasRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/asistencias': typeof AsistenciasRoute
+  '/auth': typeof AuthRoute
+  '/catalogo': typeof CatalogoRoute
+  '/clientes': typeof ClientesRoute
+  '/entrenamiento': typeof EntrenamientoRoute
+  '/panel': typeof PanelRoute
+  '/progreso': typeof ProgresoRoute
+  '/rutinas': typeof RutinasRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/asistencias': typeof AsistenciasRoute
+  '/auth': typeof AuthRoute
+  '/catalogo': typeof CatalogoRoute
+  '/clientes': typeof ClientesRoute
+  '/entrenamiento': typeof EntrenamientoRoute
+  '/panel': typeof PanelRoute
+  '/progreso': typeof ProgresoRoute
+  '/rutinas': typeof RutinasRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/asistencias'
+    | '/auth'
+    | '/catalogo'
+    | '/clientes'
+    | '/entrenamiento'
+    | '/panel'
+    | '/progreso'
+    | '/rutinas'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/asistencias'
+    | '/auth'
+    | '/catalogo'
+    | '/clientes'
+    | '/entrenamiento'
+    | '/panel'
+    | '/progreso'
+    | '/rutinas'
+  id:
+    | '__root__'
+    | '/'
+    | '/asistencias'
+    | '/auth'
+    | '/catalogo'
+    | '/clientes'
+    | '/entrenamiento'
+    | '/panel'
+    | '/progreso'
+    | '/rutinas'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AsistenciasRoute: typeof AsistenciasRoute
+  AuthRoute: typeof AuthRoute
+  CatalogoRoute: typeof CatalogoRoute
+  ClientesRoute: typeof ClientesRoute
+  EntrenamientoRoute: typeof EntrenamientoRoute
+  PanelRoute: typeof PanelRoute
+  ProgresoRoute: typeof ProgresoRoute
+  RutinasRoute: typeof RutinasRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +156,75 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/asistencias': {
+      id: '/asistencias'
+      path: '/asistencias'
+      fullPath: '/asistencias'
+      preLoaderRoute: typeof AsistenciasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/catalogo': {
+      id: '/catalogo'
+      path: '/catalogo'
+      fullPath: '/catalogo'
+      preLoaderRoute: typeof CatalogoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clientes': {
+      id: '/clientes'
+      path: '/clientes'
+      fullPath: '/clientes'
+      preLoaderRoute: typeof ClientesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/entrenamiento': {
+      id: '/entrenamiento'
+      path: '/entrenamiento'
+      fullPath: '/entrenamiento'
+      preLoaderRoute: typeof EntrenamientoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/panel': {
+      id: '/panel'
+      path: '/panel'
+      fullPath: '/panel'
+      preLoaderRoute: typeof PanelRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/progreso': {
+      id: '/progreso'
+      path: '/progreso'
+      fullPath: '/progreso'
+      preLoaderRoute: typeof ProgresoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/rutinas': {
+      id: '/rutinas'
+      path: '/rutinas'
+      fullPath: '/rutinas'
+      preLoaderRoute: typeof RutinasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AsistenciasRoute: AsistenciasRoute,
+  AuthRoute: AuthRoute,
+  CatalogoRoute: CatalogoRoute,
+  ClientesRoute: ClientesRoute,
+  EntrenamientoRoute: EntrenamientoRoute,
+  PanelRoute: PanelRoute,
+  ProgresoRoute: ProgresoRoute,
+  RutinasRoute: RutinasRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
